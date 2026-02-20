@@ -37,7 +37,7 @@ This is a comprehensive **Point of Sale (POS) system** developed as a full-stack
 ## Technologies Used
 
 * **Backend:**
-    * **Java 21+**
+    * **Java 21**
     * **Spring Boot**
     * **Spring Data JPA** (for database interaction)
     * **Maven** (for dependency management)
